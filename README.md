@@ -1,1 +1,3 @@
-Hello! This is an overview of Liam and Yuze's code for our HD project for fall of 2026
+Hello! This is an overview of Liam and Yuze's code for our HD project for fall of 2026. Attached to this repository are several Juypter Lab Notebook files. Hydrogen.ipynb is the theoretical splitting of Hydrogen and Deuterium. Liam and Thomas Code 3.ipynb is the code which runs the Ebert Spectrometer. The xlsx and csv files is the data collected - this data is important for our experiment, and is the name of the files which is called in refinedHD.ipynb. refinedHD.ipynb manages most of the heavy math and coding side of the project, other than the Hydrogen splitting. If someone uses this code, be mindful of the names and contents of the xlsv and csv files. 
+
+- L
